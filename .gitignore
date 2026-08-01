@@ -1,0 +1,33 @@
+# Secrets — NEVER commit this
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Transcripts contain run-specific data; keep .gitkeep but ignore actual logs
+transcripts/*.json
+transcripts/*.md
+
+# OS
+.DS_Store
+Thumbs.db
